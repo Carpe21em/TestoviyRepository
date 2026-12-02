@@ -1,0 +1,20 @@
+C:\Users\S(316-09)\source\repos\Авторизация\Авторизация\bin\Debug\Авторизация.exe.config
+C:\Users\S(316-09)\source\repos\Авторизация\Авторизация\bin\Debug\Авторизация.exe
+C:\Users\S(316-09)\source\repos\Авторизация\Авторизация\bin\Debug\Авторизация.pdb
+C:\Users\S(316-09)\source\repos\Авторизация\Авторизация\obj\Debug\Авторизация.csprojAssemblyReference.cache
+C:\Users\S(316-09)\source\repos\Авторизация\Авторизация\obj\Debug\Авторизация.Form1.resources
+C:\Users\S(316-09)\source\repos\Авторизация\Авторизация\obj\Debug\Авторизация.Properties.Resources.resources
+C:\Users\S(316-09)\source\repos\Авторизация\Авторизация\obj\Debug\Авторизация.csproj.GenerateResource.cache
+C:\Users\S(316-09)\source\repos\Авторизация\Авторизация\obj\Debug\Авторизация.exe
+C:\Users\S(316-09)\source\repos\Авторизация\Авторизация\obj\Debug\Авторизация.pdb
+C:\Users\S(316-09)\source\repos\Авторизация\Авторизация\obj\Debug\Авторизация.Form2.resources
+D:\Основы АиП  ((WindowsForms))\Авторизация\Авторизация\bin\Debug\Авторизация.exe.config
+D:\Основы АиП  ((WindowsForms))\Авторизация\Авторизация\bin\Debug\Авторизация.exe
+D:\Основы АиП  ((WindowsForms))\Авторизация\Авторизация\bin\Debug\Авторизация.pdb
+D:\Основы АиП  ((WindowsForms))\Авторизация\Авторизация\obj\Debug\Авторизация.csprojAssemblyReference.cache
+D:\Основы АиП  ((WindowsForms))\Авторизация\Авторизация\obj\Debug\Авторизация.Form1.resources
+D:\Основы АиП  ((WindowsForms))\Авторизация\Авторизация\obj\Debug\Авторизация.Form2.resources
+D:\Основы АиП  ((WindowsForms))\Авторизация\Авторизация\obj\Debug\Авторизация.Properties.Resources.resources
+D:\Основы АиП  ((WindowsForms))\Авторизация\Авторизация\obj\Debug\Авторизация.csproj.GenerateResource.cache
+D:\Основы АиП  ((WindowsForms))\Авторизация\Авторизация\obj\Debug\Авторизация.exe
+D:\Основы АиП  ((WindowsForms))\Авторизация\Авторизация\obj\Debug\Авторизация.pdb

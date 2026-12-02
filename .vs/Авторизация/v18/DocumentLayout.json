@@ -1,0 +1,52 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u041D\u0430\u0441\\Desktop\\\u041D\u0410\u0421\u0422\u042F \u0423\u0427\u0415\u0411\u0410\\2 \u041A\u0423\u0420\u0421\\\u041E\u0441\u043D\u043E\u0432\u044B \u0410\u0438\u041F\\\u041E\u0441\u043D\u043E\u0432\u044B \u0410\u0438\u041F  ((WindowsForms))\\\u0410\u0432\u0442\u043E\u0440\u0438\u0437\u0430\u0446\u0438\u044F\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A4FD26D1-194E-4E09-85DA-F648C4CAF082}|\u0410\u0432\u0442\u043E\u0440\u0438\u0437\u0430\u0446\u0438\u044F\\\u0410\u0432\u0442\u043E\u0440\u0438\u0437\u0430\u0446\u0438\u044F.csproj|c:\\users\\\u043D\u0430\u0441\\desktop\\\u043D\u0430\u0441\u0442\u044F \u0443\u0447\u0435\u0431\u0430\\2 \u043A\u0443\u0440\u0441\\\u043E\u0441\u043D\u043E\u0432\u044B \u0430\u0438\u043F\\\u043E\u0441\u043D\u043E\u0432\u044B \u0430\u0438\u043F  ((windowsforms))\\\u0430\u0432\u0442\u043E\u0440\u0438\u0437\u0430\u0446\u0438\u044F\\\u0430\u0432\u0442\u043E\u0440\u0438\u0437\u0430\u0446\u0438\u044F\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4FD26D1-194E-4E09-85DA-F648C4CAF082}|\u0410\u0432\u0442\u043E\u0440\u0438\u0437\u0430\u0446\u0438\u044F\\\u0410\u0432\u0442\u043E\u0440\u0438\u0437\u0430\u0446\u0438\u044F.csproj|solutionrelative:\u0430\u0432\u0442\u043E\u0440\u0438\u0437\u0430\u0446\u0438\u044F\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4FD26D1-194E-4E09-85DA-F648C4CAF082}|\u0410\u0432\u0442\u043E\u0440\u0438\u0437\u0430\u0446\u0438\u044F\\\u0410\u0432\u0442\u043E\u0440\u0438\u0437\u0430\u0446\u0438\u044F.csproj|C:\\Users\\\u041D\u0430\u0441\\Desktop\\\u041D\u0410\u0421\u0422\u042F \u0423\u0427\u0415\u0411\u0410\\2 \u041A\u0423\u0420\u0421\\\u041E\u0441\u043D\u043E\u0432\u044B \u0410\u0438\u041F\\\u041E\u0441\u043D\u043E\u0432\u044B \u0410\u0438\u041F  ((WindowsForms))\\\u0410\u0432\u0442\u043E\u0440\u0438\u0437\u0430\u0446\u0438\u044F\\\u0430\u0432\u0442\u043E\u0440\u0438\u0437\u0430\u0446\u0438\u044F\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A4FD26D1-194E-4E09-85DA-F648C4CAF082}|\u0410\u0432\u0442\u043E\u0440\u0438\u0437\u0430\u0446\u0438\u044F\\\u0410\u0432\u0442\u043E\u0440\u0438\u0437\u0430\u0446\u0438\u044F.csproj|solutionrelative:\u0430\u0432\u0442\u043E\u0440\u0438\u0437\u0430\u0446\u0438\u044F\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0441\\Desktop\\\u041D\u0410\u0421\u0422\u042F \u0423\u0427\u0415\u0411\u0410\\2 \u041A\u0423\u0420\u0421\\\u041E\u0441\u043D\u043E\u0432\u044B \u0410\u0438\u041F\\\u041E\u0441\u043D\u043E\u0432\u044B \u0410\u0438\u041F  ((WindowsForms))\\\u0410\u0432\u0442\u043E\u0440\u0438\u0437\u0430\u0446\u0438\u044F\\\u0410\u0432\u0442\u043E\u0440\u0438\u0437\u0430\u0446\u0438\u044F\\Form1.cs",
+              "RelativeDocumentMoniker": "\u0410\u0432\u0442\u043E\u0440\u0438\u0437\u0430\u0446\u0438\u044F\\Form1.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0441\\Desktop\\\u041D\u0410\u0421\u0422\u042F \u0423\u0427\u0415\u0411\u0410\\2 \u041A\u0423\u0420\u0421\\\u041E\u0441\u043D\u043E\u0432\u044B \u0410\u0438\u041F\\\u041E\u0441\u043D\u043E\u0432\u044B \u0410\u0438\u041F  ((WindowsForms))\\\u0410\u0432\u0442\u043E\u0440\u0438\u0437\u0430\u0446\u0438\u044F\\\u0410\u0432\u0442\u043E\u0440\u0438\u0437\u0430\u0446\u0438\u044F\\Form1.cs",
+              "RelativeToolTip": "\u0410\u0432\u0442\u043E\u0440\u0438\u0437\u0430\u0446\u0438\u044F\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T06:32:11.666Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\\u041D\u0430\u0441\\Desktop\\\u041D\u0410\u0421\u0422\u042F \u0423\u0427\u0415\u0411\u0410\\2 \u041A\u0423\u0420\u0421\\\u041E\u0441\u043D\u043E\u0432\u044B \u0410\u0438\u041F\\\u041E\u0441\u043D\u043E\u0432\u044B \u0410\u0438\u041F  ((WindowsForms))\\\u0410\u0432\u0442\u043E\u0440\u0438\u0437\u0430\u0446\u0438\u044F\\\u0410\u0432\u0442\u043E\u0440\u0438\u0437\u0430\u0446\u0438\u044F\\Form1.cs",
+              "RelativeDocumentMoniker": "\u0410\u0432\u0442\u043E\u0440\u0438\u0437\u0430\u0446\u0438\u044F\\Form1.cs",
+              "ToolTip": "C:\\Users\\\u041D\u0430\u0441\\Desktop\\\u041D\u0410\u0421\u0422\u042F \u0423\u0427\u0415\u0411\u0410\\2 \u041A\u0423\u0420\u0421\\\u041E\u0441\u043D\u043E\u0432\u044B \u0410\u0438\u041F\\\u041E\u0441\u043D\u043E\u0432\u044B \u0410\u0438\u041F  ((WindowsForms))\\\u0410\u0432\u0442\u043E\u0440\u0438\u0437\u0430\u0446\u0438\u044F\\\u0410\u0432\u0442\u043E\u0440\u0438\u0437\u0430\u0446\u0438\u044F\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "\u0410\u0432\u0442\u043E\u0440\u0438\u0437\u0430\u0446\u0438\u044F\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T06:32:07.732Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
